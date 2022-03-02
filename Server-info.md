@@ -10,5 +10,9 @@ There are a lot of features and many more are to come. Some of the main features
 * Java + Bedrock (phone) cross-play supported.
 * All versions supported (join from any version of Minecraft)
 * Regular events & Giveaways on Discord
-* 
+
+**How to join Club Colony SMP? (Java Edition)**
+
+
+ 
 
